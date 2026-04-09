@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 650px;
+}
+
+th, td {
+    border: 1px solid #d9e3e3;
+    padding: 10px;
+    cursor: pointer;
+    vertical-align: top;
+}
+
+th {
+    background-color: #1f66c1;
+    color: white;
+}
+
+.web {
+    background-color: #a8d5c2;
+}
+
+.logica {
+    background-color: #f0c232;
+}
+
+.disciplina-web {
+    background-color: #a8d5c2;
+    font-weight: bold;
+    vertical-align: top;
+}
+
+.disciplina-logica {
+    background-color: #f0c232;
+    font-weight: bold;
+    vertical-align: top;
+}
+
+.media-web {
+    background-color: #a8d5c2;
+    font-weight: bold;
+}
+
+.media-logica {
+    background-color: #f0c232;
+    font-weight: bold;
+}
+
+tr:hover td {
+    color: #ffffff;
+    font-weight: bold;
+    opacity: 0.9;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Lista 9 - Exercício 3</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<h1>Tabela Interativa</h1>
+
+<table>
+    <tr>
+        <th>Disciplina</th>
+        <th>Aluno</th>
+        <th>P1</th>
+        <th>P2</th>
+        <th>Total</th>
+    </tr>
+
+    <tr class="web">
+        <td rowspan="5" class="disciplina-web" onclick="clicou('Web')">Web</td>
+        <td onclick="clicou('José da Silva - Web')">José da Silva</td>
+        <td onclick="clicou('P1 José da Silva - Web')">30</td>
+        <td onclick="clicou('P2 José da Silva - Web')">10</td>
+        <td onclick="clicou('Total José da Silva - Web')">40</td>
+    </tr>
+    <tr class="web">
+        <td onclick="clicou('Maria da Silva - Web')">Maria da Silva</td>
+        <td onclick="clicou('P1 Maria da Silva - Web')">25</td>
+        <td onclick="clicou('P2 Maria da Silva - Web')">7</td>
+        <td onclick="clicou('Total Maria da Silva - Web')">32</td>
+    </tr>
+    <tr class="web">
+        <td onclick="clicou('Ronildo Graves - Web')">Ronildo Graves</td>
+        <td onclick="clicou('P1 Ronildo Graves - Web')">12</td>
+        <td onclick="clicou('P2 Ronildo Graves - Web')">3</td>
+        <td onclick="clicou('Total Ronildo Graves - Web')">15</td>
+    </tr>
+    <tr class="web">
+        <td onclick="clicou('Joselita Santos - Web')">Joselita Santos</td>
+        <td onclick="clicou('P1 Joselita Santos - Web')">15</td>
+        <td onclick="clicou('P2 Joselita Santos - Web')">8</td>
+        <td onclick="clicou('Total Joselita Santos - Web')">23</td>
+    </tr>
+    <tr class="media-web">
+        <td colspan="4" onclick="clicou('Média Web: 27,5')">Média Web: 27,5</td>
+    </tr>
+
+    <tr class="logica">
+        <td rowspan="6" class="disciplina-logica" onclick="clicou('Lógica de Programação')">Lógica de programação</td>
+        <td onclick="clicou('José da Silva - Lógica')">José da Silva</td>
+        <td onclick="clicou('P1 José da Silva - Lógica')">20</td>
+        <td onclick="clicou('P2 José da Silva - Lógica')">9</td>
+        <td onclick="clicou('Total José da Silva - Lógica')">29</td>
+    </tr>
+    <tr class="logica">
+        <td onclick="clicou('Maria da Silva - Lógica')">Maria da Silva</td>
+        <td onclick="clicou('P1 Maria da Silva - Lógica')">32</td>
+        <td onclick="clicou('P2 Maria da Silva - Lógica')">0</td>
+        <td onclick="clicou('Total Maria da Silva - Lógica')">32</td>
+    </tr>
+    <tr class="logica">
+        <td onclick="clicou('Ronildo Graves - Lógica')">Ronildo Graves</td>
+        <td onclick="clicou('P1 Ronildo Graves - Lógica')">18</td>
+        <td onclick="clicou('P2 Ronildo Graves - Lógica')">5</td>
+        <td onclick="clicou('Total Ronildo Graves - Lógica')">23</td>
+    </tr>
+    <tr class="logica">
+        <td onclick="clicou('Ronildo Campos - Lógica')">Ronildo Campos</td>
+        <td onclick="clicou('P1 Ronildo Campos - Lógica')">35</td>
+        <td onclick="clicou('P2 Ronildo Campos - Lógica')">0</td>
+        <td onclick="clicou('Total Ronildo Campos - Lógica')">35</td>
+    </tr>
+    <tr class="logica">
+        <td onclick="clicou('Janaína Murtosa - Lógica')">Janaína Murtosa</td>
+        <td onclick="clicou('P1 Janaína Murtosa - Lógica')">30</td>
+        <td onclick="clicou('P2 Janaína Murtosa - Lógica')">10</td>
+        <td onclick="clicou('Total Janaína Murtosa - Lógica')">40</td>
+    </tr>
+    <tr class="media-logica">
+        <td colspan="4" onclick="clicou('Média Lógica de Programação: 31,8')">Média Lógica de Programação: 31,8</td>
+    </tr>
+</table>
+
+<script src="clicar.js"></script>
+</body>
+</html>
